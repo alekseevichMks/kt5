@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Моя машинка</title>
+    <style>
+        body {
+            margin: 0;
+            background: lightblue;
+            overflow: hidden;
+        }
+
+        .car {
+            width: 200px;
+            height: 70px;
+            background: black;
+            position: absolute;
+            left: -200px;
+            bottom: 80px;
+            border-radius: 0;
+            animation: move 6s forwards;
+        }
+
+        .wheel {
+            width: 35px;
+            height: 35px;
+            background: black;
+            border: 5px solid black;
+            border-radius: 50%;
+            position: absolute;
+            bottom: -15px;
+        }
+
+        .one {
+            left: 25px;
+        }
+
+        .two {
+            right: 25px;
+        }
+
+        .road {
+            height: 60px;
+            background: gray;
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+        }
+
+        @keyframes move {
+            from {
+                left: -200px;
+            }
+            to {
+                left: calc(100% - 250px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="road"></div>
+
+    <div class="car">
+        <div class="wheel one"></div>
+        <div class="wheel two"></div>
+    </div>
+</body>
+</html>
